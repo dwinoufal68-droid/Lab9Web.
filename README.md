@@ -89,7 +89,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 ![Edit Pengguna](screenshots/08-edit-pengguna.png)
 
 ### 9. Hapus Pengguna
-![Hapus Pengguna](screenshots/09-hapus-pengguna.png)
+![Hapus Pengguna](screenshots/09-hap<img width="793" height="478" alt="Screenshot 2026-11-28 224446" src="https://github.com/user-attachments/assets/0483afb8-0302-4957-adf9-14aa372319a9" />
+us-pengguna.png)
 
 ### 10. Halaman 404
 ![Halaman 404](screenshots<img width="790" height="396" alt="Screenshot 2026-11-28 225004" src="https://github.com/user-attachments/assets/2aee8474-f134-47ea-b4d0-eb6bfad84378" />
