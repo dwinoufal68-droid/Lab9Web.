@@ -69,7 +69,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 01-struktur-folder.png)
 
 ### 2. Dashboard
-![Dashboard](screenshots/02-dashboard.png)
+![Dashboard](screenshots/0<img width="782" height="488" alt="Screenshot 2026-11-28 234400" src="https://github.com/user-attachments/assets/038b02bd-113d-43f2-8c2f-c7600b5a9ca7" />
+2-dashboard.png)
 
 ### 3. Halaman Profil
 ![Halaman Profil](screenshots/03-halaman-profil.png)
