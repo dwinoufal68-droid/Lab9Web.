@@ -85,7 +85,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 ![Data Pengguna](screenshots/06-data-pengguna.png)
 
 ### 7. Tambah Pengguna
-![Tambah Pengguna](screenshots/07-tambah-pengguna.png)
+![Tambah Pengguna](screenshots/07-t<img width="293" height="299" alt="Screenshot 2026-11-29 000820" src="https://github.com/user-attachments/assets/3ad7e31e-5edc-43cf-b98d-b33e69da784e" />
+ambah-pengguna.png)
 
 ### 8. Edit Pengguna
 ![Edit Pengguna](screenshots/08<img width="293" height="300" alt="Screenshot 2026-11-29 000658" src="https://github.com/user-attachments/assets/8501bda7-4f80-4f03-9efe-29a5b71c39ab" />
