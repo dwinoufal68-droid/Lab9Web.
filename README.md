@@ -82,7 +82,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 ![Function PHP](screenshots/05-function-php.png)
 
 ### 6. Data Pengguna
-![Data Pengguna](screenshots/06-data-pengguna.png)
+![Data Pengguna](screenshots/06-d<img width="788" height="313" alt="Screenshot 2026-11-29 000921" src="https://github.com/user-attachments/assets/472f884e-539b-4374-8d13-865b5f376842" />
+ata-pengguna.png)
 
 ### 7. Tambah Pengguna
 ![Tambah Pengguna](screenshots/07-t<img width="293" height="299" alt="Screenshot 2026-11-29 000820" src="https://github.com/user-attachments/assets/3ad7e31e-5edc-43cf-b98d-b33e69da784e" />
