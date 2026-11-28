@@ -76,7 +76,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 ![Halaman Profil](screenshots/03-halaman-profil.png)
 
 ### 4. Halaman Kontak
-![Halaman Kontak](screenshots/04-halaman-kontak.png)
+![Halaman Kontak](screenshots/04-<img width="384" height="304" alt="Screenshot 2026-11-28 234522" src="https://github.com/user-attachments/assets/c58a3938-1983-4cec-9031-506edb7ff087" />
+halaman-kontak.png)
 
 ### 5. Function PHP
 ![Function PHP](screenshots/05-function-php.png)
