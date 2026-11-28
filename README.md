@@ -73,7 +73,8 @@ Ambil screenshot: struktur folder VS Code, dashboard, halaman profil/kontak, hel
 2-dashboard.png)
 
 ### 3. Halaman Profil
-![Halaman Profil](screenshots/03-halaman-profil.png)
+![Halaman Profil](screenshots/03-ha<img width="449" height="358" alt="Screenshot 2026-11-28 234501" src="https://github.com/user-attachments/assets/e838ca09-e13f-4410-8871-8ac0a5bfaa39" />
+laman-profil.png)
 
 ### 4. Halaman Kontak
 ![Halaman Kontak](screenshots/04-<img width="384" height="304" alt="Screenshot 2026-11-28 234522" src="https://github.com/user-attachments/assets/c58a3938-1983-4cec-9031-506edb7ff087" />
